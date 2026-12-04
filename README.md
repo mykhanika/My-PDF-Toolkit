@@ -27,6 +27,12 @@ The APK is a window onto a PDF Toolkit server (the PDF engine, OCR and Word conv
 2. Wait for Gradle sync to finish. Then **Build, Build Bundle(s) / APK(s), Build APK(s)**.
 3. The file is at `android/app/build/outputs/apk/debug/app-debug.apk`.
 
+## Continuous scrolling
+When you open a PDF, all pages appear one under another and you scroll through them with the mouse wheel, the scroll bar or the Page Up and Page Down keys. The page number at the bottom and the thumbnail list follow where you are. Only the pages near the screen are drawn, so very long documents stay fast.
+- **View → Layout → Single Page** shows one page at a time (Page Up and Page Down turn the page). **Continuous** switches back. Your choice is remembered.
+- All tools (highlight, pen, text, signature, stamps, redact, measure and the rest) work on any page you can see. Find jumps to matches anywhere in the scroll.
+- Ctrl + mouse wheel and the zoom bar keep your place on the page while you zoom.
+
 ## Side panes (View tab, or the small buttons at the bottom right)
 Switch each panel on or off in **View → Panes** or with the 🖼 🕘 🧰 buttons in the status bar. Your choices are remembered. Drag the thin bar beside a panel to make it wider or narrower (double-click the bar to reset, or use **View → Reset Widths**).
 - **Pages:** page thumbnails on the left. Click one to jump to the page. **Right-click** a thumbnail for page actions: rotate, insert blank page before or after, duplicate, move up or down or to a position, extract, print or delete the page.
